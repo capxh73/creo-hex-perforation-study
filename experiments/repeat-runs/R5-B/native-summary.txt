@@ -1,0 +1,6 @@
+run_id=R5-B
+version=Creo 10.0 build=2023073
+benchmark_ms=50007.273
+step_export=0
+probe_rc=0
+original_log_sha256=0d668852b6ed98336614bf6191c66721948b86c2da765d36fad254ffa2c475f6

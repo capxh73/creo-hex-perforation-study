@@ -1,0 +1,17 @@
+{
+  "fixture": "F02-medium-offset",
+  "strategy": "C: general point-driven pattern and rigid edge cut",
+  "native_release": "Creo 10.0 build 2023073",
+  "benchmark_ms": 8269.325,
+  "native_save_return": 0,
+  "native_reopen_return": 0,
+  "reopen_regeneration_return": 0,
+  "reopen_volume_mm3": 8762.15720175,
+  "save_export_return": 0,
+  "reopen_export_return": 0,
+  "native_copy_sha256_match": true,
+  "source_fixture_and_hole_table_sha256_unchanged": true,
+  "scope": "Separate Creo processes; native file retained privately; both STEP exports anonymized in headers only. Not included in the original timing sample.",
+  "save_published_sha256": "1cad6273425aa554f3503838e80b12b577d18deef126dcc56c2fc24438d55a60",
+  "reopen_published_sha256": "8bcb78d9bd88ed4914fe480a5b3b6d8b96824b219c80e4d928031da38210a11a"
+}

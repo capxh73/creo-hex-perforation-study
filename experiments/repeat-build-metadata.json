@@ -1,0 +1,21 @@
+{
+  "recorded_after_run": true,
+  "note": "DLL hashes measured on retained binaries after the completed experiment; file timestamps predate all runs. Each saved run registration refers to its strategy binary, not an independently captured load hash.",
+  "runtime": "Creo Parametric 10.0.0.0 / build 2023073",
+  "sdk": "Creo TOOLKIT 10.0.11.0",
+  "compiler": "MSVC 14.44",
+  "machine_id": "personal-laptop-01",
+  "cpu": "AMD Ryzen 5 4600H (6 cores, 12 logical processors)",
+  "memory_bytes": 16505966592,
+  "os": "Windows 11 10.0.22631",
+  "dll_sha256": {
+    "A": "a7c6e400b174459e563d20d00cf178e7b2d218a3deb836dff1b7722e6e8e108d",
+    "B": "a720c89b4ccc974d21a50824f0c92cecc715a13d9aea899498b303b3f4f24717",
+    "C": "4b47c2936ac367961a2822ca0d33fa92e7202c676e26f202e7b943ebff69cf63"
+  },
+  "source_sha256": {
+    "A": "e53735633efca3ea7c10b4a26b2ae7ed677449399f7239ab6a49c86a61798cc2",
+    "B": "557ce9bd283cf7238e6ed0658bb001a0eb57c0222f0e1f8a5283217b3e0f7c4b",
+    "C": "5fbfc6f3e4cd80947f271c466163760a7f99c52829da8cf2cdde0507c8bb3636"
+  }
+}

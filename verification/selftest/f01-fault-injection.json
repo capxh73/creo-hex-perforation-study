@@ -1,0 +1,227 @@
+{
+  "fixture": "F01-small",
+  "description": "synthetic geometry verifier fault injection, not Creo execution or rollback",
+  "cases": [
+    {
+      "case": "positive_oracle",
+      "expect_accept": true,
+      "global_pass": true,
+      "full_loop_pass": true,
+      "accept": true,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": true,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          33,
+          33
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1681.3450201772102,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 0,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "positive_creo_export",
+      "expect_accept": true,
+      "global_pass": true,
+      "full_loop_pass": true,
+      "accept": true,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": true,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          33,
+          33
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1681.3450201769433,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 4.547473508864641e-13,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "uncut_original",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": false,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          2,
+          2
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": -9.094947017729282e-13,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 1681.3450201772093,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "missing_full_hole",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": false,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          32,
+          32
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1633.3065910281232,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 48.03842914791767,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "full_hole_shifted_equal_volume",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": false,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          33,
+          33
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1681.3450201763899,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 3.224999999819147,
+        "missing_material_mm3": 3.2249999989987828,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "missing_edge_notch",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": true,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          33,
+          33
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1657.3258056022646,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 24.01921457393223,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "edge_notch_shifted_equal_volume",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": true,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          33,
+          33
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1681.3450201763894,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 1.6124999999005922,
+        "missing_material_mm3": 1.6124999990797733,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "original_round_hole_filled",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": false,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          32,
+          32
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1676.0435825734478,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 5.301437602928672,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "blind_full_hole",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": false,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "expected_internal_loops_each_cap": 33,
+        "actual_internal_loops_bottom_top": [
+          33,
+          32
+        ],
+        "planned_edge_notches": 8,
+        "actual_removed_volume_mm3": 1657.325805602254,
+        "expected_removed_volume_mm3": 1681.3450201772987,
+        "excess_material_mm3": 24.01921457396338,
+        "missing_material_mm3": 0,
+        "volume_tolerance_mm3": 0.1,
+        "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+      }
+    },
+    {
+      "case": "extraneous_solid",
+      "expect_accept": false,
+      "global_pass": false,
+      "full_loop_pass": true,
+      "accept": false,
+      "passed_expectation": true,
+      "geometry": {
+        "pass": false,
+        "reason": "invalid geometry or not one solid"
+      }
+    }
+  ],
+  "passed": 10,
+  "total": 10
+}

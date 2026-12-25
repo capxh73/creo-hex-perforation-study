@@ -1,0 +1,36 @@
+{
+  "fixture": "F02-medium-offset",
+  "unit": "mm",
+  "plate_origin": [
+    37,
+    -21,
+    0
+  ],
+  "plate_size": [
+    97.20875816109297,
+    79.5,
+    3.0
+  ],
+  "hex_af_mm": 4.3,
+  "minimum_hex_web_mm": 1.0,
+  "planned": 310,
+  "full": 290,
+  "edge": 20,
+  "existing_openings": [
+    [
+      38.5,
+      18.75
+    ],
+    [
+      132.708758161093,
+      18.75
+    ]
+  ],
+  "existing_opening_radius_mm": 0.75,
+  "expected_removed_volume_mm3": 14411.528744376836,
+  "cadquery_version": "2.7.0",
+  "expected_not_creo_output": true,
+  "before.step_sha256": "905df58da2ab7a27c6ac449145d41bb4c5bde68f130a83325abd3a9a3a7889e5",
+  "expected.step_sha256": "8836e8200d91c9347f4f1aa4cc091522f4d6f17e6aabee8eb112f619ea615400",
+  "holes.csv_sha256": "175a97a0bd1e55e517ecfcca52adedae47158a9f4840588bb8d28aef08c961cd"
+}

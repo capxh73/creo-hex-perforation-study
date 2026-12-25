@@ -1,0 +1,6 @@
+run_id=R3-C
+version=Creo 10.0 build=2023073
+benchmark_ms=8259
+step_export=0
+probe_rc=0
+original_log_sha256=e315ca668e762209faaa14cda3d1cd2af4043c8614a4e2d27b63679de6752c95

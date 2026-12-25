@@ -1,0 +1,13 @@
+{
+  "original_step_sha256": "94e3114d17726f6b0fca1e7b4a7684529fdb463cc8e300c7bf146bc19f3d5fea",
+  "sanitized_step_sha256": "b9eab971fdfa916042e822a4710413b9492b824042264fb4e2284652329b6b4e",
+  "transformation": "Removed author identifier in FILE_NAME header only; all DATA bytes unchanged",
+  "data_same": true,
+  "runtime": "Creo Parametric 10.0.0.0 / build 2023073",
+  "sdk": "Creo TOOLKIT 10.0.11.0",
+  "compiler": "MSVC 14.44",
+  "mode": "direct rigid sketch, 31 full + 8 edge",
+  "elapsed_seconds": 0.868029,
+  "elapsed_scope": "Incomplete feature creation through final solid regeneration, including plan reading inside the measured interval; excludes fixture import, post-cut mass query and STEP export.",
+  "source_probe_status": "private prototype with local paths; public portable plugin not yet ready"
+}

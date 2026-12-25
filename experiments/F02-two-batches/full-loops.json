@@ -1,0 +1,32 @@
+{
+  "pass": true,
+  "bbox_tolerance_mm": 0.01,
+  "loop_area_tolerance_mm2": 0.01,
+  "caps": [
+    {
+      "z_mm": 0,
+      "matched": 292,
+      "expected": 292,
+      "actual": 292,
+      "missing": [],
+      "unmatched_actual": 0,
+      "max_bbox_center_error_mm": 7.02016222930979e-12,
+      "max_bbox_coordinate_error_mm": 7.02016222930979e-12,
+      "max_loop_area_error_mm2": 1.2529355331025727e-10,
+      "pass": true
+    },
+    {
+      "z_mm": 3.0,
+      "matched": 292,
+      "expected": 292,
+      "actual": 292,
+      "missing": [],
+      "unmatched_actual": 0,
+      "max_bbox_center_error_mm": 7.02016222930979e-12,
+      "max_bbox_coordinate_error_mm": 7.02016222930979e-12,
+      "max_loop_area_error_mm2": 1.2532552773336647e-10,
+      "pass": true
+    }
+  ],
+  "note": "matches full and original-opening loops by bounding box and enclosed area; edge notches are checked by global geometry difference; not a general center-fit method"
+}

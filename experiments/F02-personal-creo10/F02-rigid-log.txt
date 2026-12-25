@@ -1,0 +1,113 @@
+version=Creo 10.0 build=2023073
+current_rc=-8 current_present=0
+import_rc=0 model_present=1
+display_early_rc=0
+regen_rc=0
+outline_rc=0 min=37,-21,0 max=134.20876,58.5,3
+bodies_rc=0 count=1
+body[0] state_rc=0 state=4 mass_rc=-1 volume=0
+mass_rc=0 scale=1 volume_raw=23173.6877067 volume_mm3=23173.6877067 expected_mm3=23173.685946214806
+display_rc=0
+plane id=118 p=37,-21,0 n=-1,-0,-0 area=238.5
+plane id=119 p=37,-21,0 n=-0,-1,-0 area=291.626274
+plane id=122 p=37,-21,0 n=-0,-0,-1 area=7724.56198
+plane id=123 p=134.208758,-21,0 n=1,0,0 area=238.5
+plane id=120 p=37,-21,3 n=0,0,1 area=7724.56198
+plane id=121 p=37,58.5,0 n=0,1,0 area=291.626274
+visit_surfaces=0
+top=120 count=1 side=119 count=1
+element_alloc=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_alloc=0
+element_add=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_alloc=0
+element_add=0
+modelitem=0
+selection=0
+reference=0
+element_alloc=0
+element_add=0
+reference_set=0
+element_alloc=0
+element_add=0
+element_integer=0
+element_alloc=0
+element_add=0
+element_integer=0
+modelitem=0
+selection=0
+reference=0
+element_alloc=0
+element_add=0
+reference_set=0
+model_item=0
+model_sel=0
+options_alloc=0
+incomplete_create=0
+incomplete_feature_id=133
+feature_extract=0
+path_alloc=0
+path_set=0
+path_get=0
+section_handle=0
+section_location=0
+matrix0=-1 0 0 0
+matrix1=0 -1 0 0
+matrix2=0 0 1 0
+matrix3=37 -21 3 1
+plan_full=290 plan_edge=20 expected_removed=14411.5287444
+disable_intent=0
+proj_modelitem=0
+proj_selection=0
+projection=0
+projection_geometry=0
+reference0=37.025121728,0 to 36.974878272,0
+proj_modelitem=0
+proj_selection=0
+projection=0
+projection_geometry=0
+reference1=0,-21.025121728 to 0,-20.974878272
+rigid_csys=-7.1054273576e-15,0
+coord_sys_add=0
+added_edges=1820
+section_error_alloc=0
+section_solve_rigid=0
+section_regenerate=0
+path_alloc=0
+path_set=0
+path_get=0
+material_side=0
+component_path=0
+options_realloc=0
+feature_redefine=0
+solid_regen=0
+post_mass=0
+full_fixture_cut_ms=73417.996 removed_mm3=14411.5305049 expected_removed_mm3=14411.5287444
+step_export=0
+probe_rc=0

@@ -22,6 +22,13 @@ Strategy C was **8.11× as fast** as A on this single fixed fixture, with 87.7% 
 
 A separate native save/reopen experiment ran C, saved, reopened and regenerated the model in a second Creo process. Both STEP exports passed: each cap matched 292/292 complete and original openings; global Boolean difference was below 0.1 mm³ in each direction. This separate run is not included in the 18 timing results.
 
+## Browse the study
+
+- [Synthetic fixtures](fixtures/) – native-independent STEP inputs, expected solids and fixed hole plans.
+- [Verification code](verification/) – read and run the independent geometric checks.
+- [Experiments and evidence](experiments/) – protocol, provenance, statistics and individual run summaries.
+- [Complete v1.0.0 release](https://github.com/capxh73/creo-hex-perforation-study/releases/tag/v1.0.0) – all measured STEP files and exact archived evidence.
+
 ## Verify the evidence
 
 The [complete v1.0 bundle](creo-hex-perforation-study-v1.0.zip) includes:
@@ -30,7 +37,15 @@ The [complete v1.0 bundle](creo-hex-perforation-study-v1.0.zip) includes:
 - the separate save/reopen outputs and independent checks;
 - CadQuery fixture generation, combined verification, negative tests, statistics scripts, report, references and SHA-256 manifest.
 
-After extracting the archive, run from its root using Python with CadQuery 2.7.0 installed:
+For a small standalone check, clone/download this repository and run from its root:
+
+```bash
+python -m pip install -r requirements.txt
+python verification/check_result.py fixtures/F01-small experiments/F01-personal-creo10/F01-rigid-actual.stp
+python verification/test_negative.py
+```
+
+For the larger measurement data and exact repeat analysis, extract the release archive and run from its root using Python with CadQuery 2.7.0 installed:
 
 ```bash
 python -m pip install -r requirements.txt

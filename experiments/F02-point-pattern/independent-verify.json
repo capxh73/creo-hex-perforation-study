@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "expected_internal_loops_each_cap": 292,
+  "actual_internal_loops_bottom_top": [
+    292,
+    292
+  ],
+  "planned_edge_notches": 20,
+  "actual_removed_volume_mm3": 14411.52874447531,
+  "expected_removed_volume_mm3": 14411.528744376836,
+  "excess_material_mm3": 7.275957614183426e-12,
+  "missing_material_mm3": 1.0126314009539783e-07,
+  "volume_tolerance_mm3": 0.1,
+  "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+}

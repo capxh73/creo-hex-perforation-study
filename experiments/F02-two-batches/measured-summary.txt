@@ -1,0 +1,17 @@
+version=Creo 10.0 build=2023073
+plan_full=290 plan_edge=20 expected_removed=14411.5287444
+batch_begin=1
+batch_contours=155 expected_removed=7445.95651794
+solve_ms=24205.903
+redefine_ms=1523.663
+regen_ms=10.209
+full_fixture_cut_ms=25798.517 removed_mm3=7445.9582784 expected_removed_mm3=7445.95651794
+batch_begin=2
+batch_contours=155 expected_removed=6965.57222646
+solve_ms=23091.234
+redefine_ms=1115.254
+regen_ms=8.315
+full_fixture_cut_ms=24347.501 removed_mm3=6965.57222646 expected_removed_mm3=6965.57222646
+two_batch_total_ms=50232.379 total_removed_mm3=14411.5305049 expected_removed_mm3=14411.5287444
+step_export=0
+probe_rc=0

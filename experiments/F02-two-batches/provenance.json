@@ -1,0 +1,13 @@
+{
+  "original_step_sha256": "08dc07c5c5677856889298cb7250d822f2355287d12249feaf8e77063dac6c94",
+  "sanitized_step_sha256": "11727026f8c76cf4b75759cd853bb56f763c1443f7a30d92c50d64bec5bf52d3",
+  "data_same": true,
+  "transformation": "Removed author identifier in FILE_NAME header only; DATA section unchanged",
+  "raw_log_sha256": "fba0fdcb4adbc7f3d42551ed6d1fc9381ff84f3844639afa0d8a8159cfc825fc",
+  "summary_is_extract": true,
+  "runtime": "Creo Parametric 10.0.0.0 / build 2023073",
+  "mode": "two rigid cuts: 155 full, then 135 full + 20 edge",
+  "elapsed_seconds": 50.232379,
+  "elapsed_scope": "Plan read through final post-cut mass check; excludes fixture import and STEP export. Includes per-stage mass checks.",
+  "build_sha256": "fecb8dad24a1b04284d74ac5ca816eed914a54311145bbdf6921010284b71729"
+}

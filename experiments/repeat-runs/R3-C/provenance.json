@@ -1,0 +1,9 @@
+{
+  "original_step_sha256": "780b59278fb1d494b7245e91c86053b58200b8019d6f8b73cf72b2a44e92e7d1",
+  "sanitized_step_sha256": "111f5aff43ffbffbe5891539cea5728d0cc0d52b19abfb3d1d144e0c36eaf4d5",
+  "original_data_sha256": "79e1086ffbaced7dc7c4a3467fe3d0057e137bb7e790f0c679e4d927d894706d",
+  "sanitized_data_sha256": "79e1086ffbaced7dc7c4a3467fe3d0057e137bb7e790f0c679e4d927d894706d",
+  "transformation": "FILE_NAME author field only; identical DATA bytes",
+  "native_log_sha256": "e315ca668e762209faaa14cda3d1cd2af4043c8614a4e2d27b63679de6752c95",
+  "original_independent_report_sha256": "63428f79743fa323a9ae1a0fc11199b163fa0514524064ade22d9db61b20908c"
+}

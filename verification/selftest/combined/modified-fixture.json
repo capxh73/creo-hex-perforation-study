@@ -1,0 +1,12 @@
+{
+  "pass": false,
+  "fixture": "F01-small",
+  "fixture_hashes": {
+    "before.step": "c695d3c79b7a24fdd1a7b185ede818ff643161423b383c0dc5594e69ea55e56f",
+    "holes.csv": "92c1f42378c3f2eb9fd4194c4bb7b0780931bcc23214d35242a8f9211118324e",
+    "expected.step": "77242f752b8f5c3cc37882b1ec6c0e7f08bee31e125170b9d5cb98aa6e3179ab"
+  },
+  "actual_sha256": "b9eab971fdfa916042e822a4710413b9492b824042264fb4e2284652329b6b4e",
+  "cadquery_version": "2.7.0",
+  "reason": "fixture files do not match manifest"
+}

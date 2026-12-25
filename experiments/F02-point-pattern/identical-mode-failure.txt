@@ -1,0 +1,8 @@
+FAILED: identical regeneration mode, no STEP export, no save or fallback. Creo message indicated 289 failed member features and one child-of-failed.
+Original log SHA-256: 8472bdf8d5c11d6aee5dd3e49025fe24559f1b49523fe6263fd3c1e3d636bc26
+datum_id=133 verified_points=290 max_coordinate_error_mm=5.00008923154e-10
+datum_ms=144.605
+pattern_create=0
+pattern_regen=0
+pattern_ms=5563.009 members=291 total_full_removed=48.0401896243 expected_full_removed=13931.1444529
+probe_rc=74

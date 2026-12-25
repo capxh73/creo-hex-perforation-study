@@ -1,0 +1,56 @@
+{
+  "pass": true,
+  "fixture": "F01-small",
+  "fixture_hashes": {
+    "before.step": "c695d3c79b7a24fdd1a7b185ede818ff643161423b383c0dc5594e69ea55e56f",
+    "holes.csv": "b8d1b6d39181b1a2816ba3b2da2adf5c6b77aecf0bfa6cf83bd04e694016991a",
+    "expected.step": "77242f752b8f5c3cc37882b1ec6c0e7f08bee31e125170b9d5cb98aa6e3179ab"
+  },
+  "actual_sha256": "b9eab971fdfa916042e822a4710413b9492b824042264fb4e2284652329b6b4e",
+  "cadquery_version": "2.7.0",
+  "global_geometry": {
+    "pass": true,
+    "expected_internal_loops_each_cap": 33,
+    "actual_internal_loops_bottom_top": [
+      33,
+      33
+    ],
+    "planned_edge_notches": 8,
+    "actual_removed_volume_mm3": 1681.3450201769433,
+    "expected_removed_volume_mm3": 1681.3450201772987,
+    "excess_material_mm3": 4.547473508864641e-13,
+    "missing_material_mm3": 0,
+    "volume_tolerance_mm3": 0.1,
+    "note": "global geometry equivalence to the oracle; not a per-hole centre-tolerance claim"
+  },
+  "full_and_original_loops": {
+    "bbox_tolerance_mm": 0.01,
+    "loop_area_tolerance_mm2": 0.01,
+    "caps": [
+      {
+        "z_mm": 0,
+        "matched": 33,
+        "expected": 33,
+        "actual": 33,
+        "missing": [],
+        "unmatched_actual": 0,
+        "max_bbox_center_error_mm": 5.151434834260726e-12,
+        "max_bbox_coordinate_error_mm": 5.151434834260726e-12,
+        "max_loop_area_error_mm2": 1.2528644788289967e-10,
+        "pass": true
+      },
+      {
+        "z_mm": 3.0,
+        "matched": 33,
+        "expected": 33,
+        "actual": 33,
+        "missing": [],
+        "unmatched_actual": 0,
+        "max_bbox_center_error_mm": 5.151434834260726e-12,
+        "max_bbox_coordinate_error_mm": 5.151434834260726e-12,
+        "max_loop_area_error_mm2": 1.2529710602393607e-10,
+        "pass": true
+      }
+    ]
+  }
+}
