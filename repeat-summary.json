@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "all_success": true,
+  "missing_run_ids": [],
+  "errors": [],
+  "statistics_success_only": {
+    "direct_rigid_all": {
+      "success_count": 6,
+      "failed_count": 0,
+      "median_s": 67.075952,
+      "min_s": 64.118733,
+      "max_s": 73.430231
+    },
+    "point_pattern_general_plus_rigid_edge": {
+      "success_count": 6,
+      "failed_count": 0,
+      "median_s": 8.274136500000001,
+      "min_s": 7.91915,
+      "max_s": 8.333075
+    },
+    "two_direct_rigid_batches": {
+      "success_count": 6,
+      "failed_count": 0,
+      "median_s": 44.9669015,
+      "min_s": 44.665807,
+      "max_s": 50.007273
+    }
+  }
+}
