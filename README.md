@@ -4,7 +4,7 @@
 
 An independent CAD study comparing three strategies for generating 310 hexagonal through-holes and edge notches in Creo Parametric 10.0. All 18 balanced-order runs passed independent geometric verification.
 
-[中文技术报告](REPORT.zh-CN.md) · [Download full verification bundle](creo-hex-perforation-study-v1.0.zip) · [CSV](repeat-results.csv) · [Statistics](repeat-summary.json) · [References](references.md) · [Contributors / 贡献者](CONTRIBUTORS.md)
+[中文技术报告](REPORT.zh-CN.md) · [Download full verification bundle](https://github.com/capxh73/creo-hex-perforation-study/releases/download/v1.0.0/creo-hex-perforation-study-v1.0.zip) · [CSV](repeat-results.csv) · [Statistics](repeat-summary.json) · [References](references.md) · [Contributors / 贡献者](CONTRIBUTORS.md)
 
 ![Comparison of the actual STEP outputs and fixed hole plan](hex-perforation-geometry-demo.gif)
 
@@ -31,7 +31,7 @@ A separate native save/reopen experiment ran C, saved, reopened and regenerated 
 
 ## Verify the evidence
 
-The [complete v1.0 bundle](creo-hex-perforation-study-v1.0.zip) includes:
+The [complete v1.0 bundle](https://github.com/capxh73/creo-hex-perforation-study/releases/download/v1.0.0/creo-hex-perforation-study-v1.0.zip) includes:
 - F01 and F02 synthetic before/expected STEP fixtures and fixed CSV hole plans;
 - 18 timed exports and per-run independent geometry checks, as well as earlier single-run observations;
 - the separate save/reopen outputs and independent checks;

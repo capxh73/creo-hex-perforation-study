@@ -8,7 +8,7 @@
 
 **关键词**：参数化 CAD；规则孔群；刚性草绘；点阵列；几何验收；Creo TOOLKIT
 
-下载 [v1.0 完整证据包](creo-hex-perforation-study-v1.0.zip) 后解压，可查看文中的所有相对文件路径、完整模型、脚本及原始验收文件。
+下载 [v1.0 完整证据包](https://github.com/capxh73/creo-hex-perforation-study/releases/download/v1.0.0/creo-hex-perforation-study-v1.0.zip) 后解压，可查看文中的所有相对文件路径、完整模型、脚本及原始验收文件。
 
 ## 研究问题
 规则多孔特征的生成策略会影响耗时和可编辑性；边缘截断孔与完整六角孔应按几何形状区分。接口返回成功并不证明实体切除正确。研究比较直接普通草绘、参考对齐的刚性草绘、分组切除和点阵列加刚性补切；同时考察参考原点、尺寸舍入、错误材料侧与失败恢复。
@@ -79,7 +79,7 @@ capxh73：报告作者与研究负责人。dot（ChatGPT / OpenAI）：AI 研究
 | B | 两批刚性草绘 | 6/6 | 44.967 | 44.666–50.007 |
 | C | 一般点阵列 + 刚性补切 | 6/6 | 8.274 | 7.919–8.333 |
 
-18 次原生结果均有成功状态和最终 STEP；每份 STEP 哈希与归档记录一致。独立 CadQuery 2.7.0 对 18 份输出逐件验证：实体有效且单主体，正反面各 292 个内部开口（290 整孔及 2 原孔），全局布尔差不超过预设容差，完整孔与原孔逐一匹配。边缘截断孔由全局布尔检查覆盖。详细原生摘要、独立验收、文件哈希与可重复的分析脚本见 [完整证据包](creo-hex-perforation-study-v1.0.zip)中的 `experiments/repeat-runs/` 和 [完整结果表](repeat-results.csv)。
+18 次原生结果均有成功状态和最终 STEP；每份 STEP 哈希与归档记录一致。独立 CadQuery 2.7.0 对 18 份输出逐件验证：实体有效且单主体，正反面各 292 个内部开口（290 整孔及 2 原孔），全局布尔差不超过预设容差，完整孔与原孔逐一匹配。边缘截断孔由全局布尔检查覆盖。详细原生摘要、独立验收、文件哈希与可重复的分析脚本见 [完整证据包](https://github.com/capxh73/creo-hex-perforation-study/releases/download/v1.0.0/creo-hex-perforation-study-v1.0.zip)中的 `experiments/repeat-runs/` 和 [完整结果表](repeat-results.csv)。
 
 本夹具中，两批刚性草绘相对一次刚性草绘的中位耗时降低 33.0%；一般点阵列加补切中位耗时约为一次刚性草绘的 12.3%，速度约 8.11 倍（耗时降低 87.7%）。三个策略的六次耗时区间没有重叠。它说明**在这个固定几何、版本、机器、策略实现和计时口径下**，两批优于一次，一般点阵列加刚性补切优于两批。本次只有一个固定中规模夹具，不是任意模型的性能保证，也不能推导通用分组阈值。
 
@@ -100,7 +100,7 @@ capxh73：报告作者与研究负责人。dot（ChatGPT / OpenAI）：AI 研究
 
 两份输出均通过预设 0.1 mm³ 体积差、0.01 mm 完整孔环包围盒及 0.01 mm² 面积的组合检验。不将此第 19 次执行计入 18 次平衡顺序的性能统计。此项验证的是该模型原生保存重载后再生几何的一致性，未覆盖特征参数逐项编辑、任意故障恢复或其他版本。原生零件和测试插件私下保留，不作为公开资产。
 
-见[完整证据包](creo-hex-perforation-study-v1.0.zip)中的 `experiments/native-persistence/`。
+见[完整证据包](https://github.com/capxh73/creo-hex-perforation-study/releases/download/v1.0.0/creo-hex-perforation-study-v1.0.zip)中的 `experiments/native-persistence/`。
 
 ## 局限与后续研究
 
